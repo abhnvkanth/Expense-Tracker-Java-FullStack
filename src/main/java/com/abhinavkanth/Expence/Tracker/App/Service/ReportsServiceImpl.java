@@ -77,12 +77,15 @@ public class ReportsServiceImpl implements ReportsService {
 
         // Category sums
         List<Object[]> catRows = repo.sumByCategory(user, fromDateSql, toDateSql, category, minAmt, maxAmt);
+<<<<<<< HEAD
         List<String> categoryLabels = new ArrayList<>();
         List<Double> categoryData = new ArrayList<>();
         for (Object[] row : catRows) {
             categoryLabels.add((String) row[0]);
             categoryData.add(((Number) row[1]).doubleValue());
         }
+=======
+>>>>>>> 7ae1a439c0e5641f26d0b40af41a7865951235ee
 
         // Top 5 (with % of total)
         double denom = totalInRange <= 0 ? 1.0 : totalInRange;
@@ -177,8 +180,13 @@ public class ReportsServiceImpl implements ReportsService {
                 round2(peakDayAmount),
                 currentRangeLabel,
                 totalInRangeLabel,
+<<<<<<< HEAD
                 categoryLabels,
                 categoryData,
+=======
+                dailyTrendLabels,
+                dailyTrendData,
+>>>>>>> 7ae1a439c0e5641f26d0b40af41a7865951235ee
                 dailyTrendLabels,
                 dailyTrendData,
                 top5,
@@ -217,9 +225,15 @@ public class ReportsServiceImpl implements ReportsService {
 
             document.add(table);
         } catch (Exception ex) {
+<<<<<<< HEAD
             throw new IllegalStateException("Could not generate PDF report", ex);
         } finally {
             if (document.isOpen()) document.close();
+=======
+            ex.printStackTrace();
+        } finally {
+            document.close();
+>>>>>>> 7ae1a439c0e5641f26d0b40af41a7865951235ee
         }
     }
 

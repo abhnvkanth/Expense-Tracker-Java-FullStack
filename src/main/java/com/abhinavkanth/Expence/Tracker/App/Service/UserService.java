@@ -8,7 +8,10 @@ import com.abhinavkanth.Expence.Tracker.App.Model.User;
 public interface UserService {
     void saveNewUser(User user);
     User findByEmail(String email);
+<<<<<<< HEAD
     boolean existsByEmail(String email);
+=======
+>>>>>>> 7ae1a439c0e5641f26d0b40af41a7865951235ee
     
 }
 

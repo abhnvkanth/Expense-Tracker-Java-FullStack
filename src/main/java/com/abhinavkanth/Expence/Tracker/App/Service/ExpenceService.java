@@ -11,6 +11,7 @@ public interface ExpenceService {
 
    Optional<Expence> findById(Long id);
 
+<<<<<<< HEAD
    Optional<Expence> findByIdAndUser(Long id, User user);
 
    List<Expence> findExpensesByUser(User user);
@@ -21,6 +22,8 @@ public interface ExpenceService {
 
    boolean deleteExpenseForUser(Long id, User user);
 
+=======
+>>>>>>> 7ae1a439c0e5641f26d0b40af41a7865951235ee
    double totalMonthlyExpense(Long userId);
 
    double totalExpence(Long userId);

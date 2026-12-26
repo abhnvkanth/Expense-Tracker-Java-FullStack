@@ -28,6 +28,7 @@ public class ExpenceServiceImpl implements ExpenceService {
     }
 
     @Override
+<<<<<<< HEAD
     public Optional<Expence> findByIdAndUser(Long id, User user) {
         return repo.findByIdAndUser(id, user);
     }
@@ -64,6 +65,8 @@ public class ExpenceServiceImpl implements ExpenceService {
     }
 
     @Override
+=======
+>>>>>>> 7ae1a439c0e5641f26d0b40af41a7865951235ee
     public double totalMonthlyExpense(Long userId) {
         LocalDate today = LocalDate.now();
         int month = today.getMonthValue();
@@ -85,10 +88,14 @@ public class ExpenceServiceImpl implements ExpenceService {
 
     @Override
     public long numberOfTransaction(User loggedInUser) {
+<<<<<<< HEAD
         LocalDate today = LocalDate.now();
         return repo.countByUserAndDateBetween(loggedInUser,
                 java.sql.Date.valueOf(today.withDayOfMonth(1)),
                 java.sql.Date.valueOf(today.withDayOfMonth(today.lengthOfMonth())));
+=======
+        return repo.countByUser(loggedInUser);
+>>>>>>> 7ae1a439c0e5641f26d0b40af41a7865951235ee
     }
 
     @Override
@@ -142,8 +149,12 @@ public class ExpenceServiceImpl implements ExpenceService {
 
     @Override
     public double totalExpence(Long userId) {
+<<<<<<< HEAD
         Double total = repo.totalExpence(userId);
         return total != null ? total : 0.0;
+=======
+        return repo.totalExpence(userId);
+>>>>>>> 7ae1a439c0e5641f26d0b40af41a7865951235ee
     }
 
 }

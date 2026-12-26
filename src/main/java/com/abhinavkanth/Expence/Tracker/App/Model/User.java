@@ -18,7 +18,10 @@ public class User {
     private Long id;
 
     private String name;
+<<<<<<< HEAD
     @Column(nullable = false, unique = true)
+=======
+>>>>>>> 7ae1a439c0e5641f26d0b40af41a7865951235ee
     private String email;
     private String password;
     private String pfpUrl;

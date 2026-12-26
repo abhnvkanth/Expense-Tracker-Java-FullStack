@@ -40,7 +40,11 @@
 @SET __MVNW_ARG0_NAME__=
 @SET MVNW_USERNAME=
 @SET MVNW_PASSWORD=
+<<<<<<< HEAD
 @IF NOT "%__MVNW_CMD__%"=="" ("%__MVNW_CMD__%" %*)
+=======
+@IF NOT "%__MVNW_CMD__%"=="" (%__MVNW_CMD__% %*)
+>>>>>>> 7ae1a439c0e5641f26d0b40af41a7865951235ee
 @echo Cannot start maven from wrapper >&2 && exit /b 1
 @GOTO :EOF
 : end batch / begin powershell #>

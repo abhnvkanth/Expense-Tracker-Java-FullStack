@@ -505,15 +505,25 @@
                 Already have an account? <a th:href="@{/login}" >Log in</a>
             </p>
             <form th:action="@{/register}" th:object="${user}" method="post" id="registration-form">
+<<<<<<< HEAD
                 <input type="hidden" th:name="${_csrf.parameterName}" th:value="${_csrf.token}" />
+=======
+>>>>>>> 7ae1a439c0e5641f26d0b40af41a7865951235ee
 
                 <div class="name-fields">
                     <input type="text" th:field="*{name}" id="firstName" name="firstName" placeholder="Full name" aria-label="First name"
                          autocomplete="given-name" />
+<<<<<<< HEAD
                 </div>
                 <input type="email" th:field="*{email}" id="email" placeholder="Enter Your E-Mail" required />
                 <div th:if="${#fields.hasErrors('email')}" th:errors="*{email}" class="text-danger"></div>
                 <p th:if="${registrationError}" th:text="${registrationError}" style="color:#b00020"></p>
+=======
+                    <input type="date" th:field="*{createdAt}" id="firstName" name="firstName" class="form-control" required placeholder="Enter the Date">     
+                    
+                </div>
+                <input type="email" th:field="*{email}" id="email" name="email" placeholder="Enter Your E-Mail" ... />
+>>>>>>> 7ae1a439c0e5641f26d0b40af41a7865951235ee
                 <div class="password-container" style="margin-top: 18px;">
                     <input type="password" th:field="*{password}" id="password" name="password" placeholder="Enter your password"
                         aria-label="Password" required autocomplete="new-password" />
@@ -561,4 +571,8 @@
 
 </body>
 
+<<<<<<< HEAD
 </html>
+=======
+</html>
+>>>>>>> 7ae1a439c0e5641f26d0b40af41a7865951235ee

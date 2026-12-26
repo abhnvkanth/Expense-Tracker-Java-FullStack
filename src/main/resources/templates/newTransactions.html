@@ -10,7 +10,10 @@
         <h2 class="mb-4">Add New Transaction</h2>
 
         <form th:action="@{/transactions/new}" th:object="${expence}" method="post">
+<<<<<<< HEAD
             <input type="hidden" th:name="${_csrf.parameterName}" th:value="${_csrf.token}" />
+=======
+>>>>>>> 7ae1a439c0e5641f26d0b40af41a7865951235ee
             <!-- Title -->
             <div class="mb-3">
                 <label for="title" class="form-label">Title</label>

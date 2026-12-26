@@ -6,7 +6,10 @@ import org.springframework.stereotype.Service;
 
 import com.abhinavkanth.Expence.Tracker.App.Model.User;
 import com.abhinavkanth.Expence.Tracker.App.Repository.UserRepository;
+<<<<<<< HEAD
 import java.util.Locale;
+=======
+>>>>>>> 7ae1a439c0e5641f26d0b40af41a7865951235ee
 
 @Service
 public class UserServiceImpl implements UserService {
@@ -24,6 +27,7 @@ public class UserServiceImpl implements UserService {
 
     @Override
     public User findByEmail(String email) {
+<<<<<<< HEAD
         return repo.findByEmail(email == null ? null : email.trim().toLowerCase(Locale.ROOT));
     }
 
@@ -31,4 +35,9 @@ public class UserServiceImpl implements UserService {
     public boolean existsByEmail(String email) {
         return email != null && repo.existsByEmailIgnoreCase(email.trim());
     }
+=======
+        return repo.findByEmail(email);
+                
+}
+>>>>>>> 7ae1a439c0e5641f26d0b40af41a7865951235ee
 }

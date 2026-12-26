@@ -1,8 +1,13 @@
 package com.abhinavkanth.Expence.Tracker.App.Repository;
 
+<<<<<<< HEAD
 import java.util.List;
 import java.util.Optional;
 import java.sql.Date;
+=======
+import java.sql.Date;
+import java.util.List;
+>>>>>>> 7ae1a439c0e5641f26d0b40af41a7865951235ee
 
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.jpa.repository.JpaRepository;
@@ -17,8 +22,11 @@ public interface ExpenceRepository extends JpaRepository<Expence, Long> {
 
 	long countByUser(User user);
 
+<<<<<<< HEAD
 	long countByUserAndDateBetween(User user, Date fromDate, Date toDate);
 
+=======
+>>>>>>> 7ae1a439c0e5641f26d0b40af41a7865951235ee
 	// Distinct category for the dropdown
 	@Query("SELECT DISTINCT e.category FROM Expence e WHERE e.user = :user")
 	List<String> findDistinctCategories(@Param("user") User user);
@@ -98,8 +106,11 @@ public interface ExpenceRepository extends JpaRepository<Expence, Long> {
 	// get all expenses for a user ordered newest -> oldest
 	List<Expence> findByUserOrderByDateDesc(User user);
 
+<<<<<<< HEAD
 	Optional<Expence> findByIdAndUser(Long id, User user);
 
+=======
+>>>>>>> 7ae1a439c0e5641f26d0b40af41a7865951235ee
 	// simple category totals (category, sum)
 	@Query("SELECT e.category, SUM(e.amount) " +
 			"FROM Expence e " +

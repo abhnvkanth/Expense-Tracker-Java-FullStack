@@ -36,6 +36,7 @@ public class controller {
 
     // to submit registere detail
     @PostMapping("/register")
+<<<<<<< HEAD
     public String registerUser(@ModelAttribute User user, BindingResult result, Model model) {
         // Validate user input
         if (result.hasErrors() || user.getName() == null || user.getName().isBlank()
@@ -57,6 +58,13 @@ public class controller {
             return "register";
         }
         user.setCreatedAt(java.sql.Date.valueOf(java.time.LocalDate.now()));
+=======
+    public String registerUser(@ModelAttribute User user, BindingResult result) {
+        // Validate user input
+        if (result.hasErrors()) {
+            return "register"; // Return to registration page if there are errors
+        }
+>>>>>>> 7ae1a439c0e5641f26d0b40af41a7865951235ee
         userService.saveNewUser(user); // Save user logic
         return "redirect:/login"; // Redirect to login after successful registration
     }
@@ -162,6 +170,15 @@ public class controller {
         return "viewTransactions";
     }
 
+<<<<<<< HEAD
+=======
+    // logout
+    @GetMapping("/logout")
+    public String logout() {
+        return "redirect:/login?logout";
+    }
+
+>>>>>>> 7ae1a439c0e5641f26d0b40af41a7865951235ee
     // to show the Profile page
     @GetMapping("/profile")
     public String showProfile(Principal principal, Model model) {
@@ -181,4 +198,8 @@ public class controller {
         }
         return "profile";
     }
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> 7ae1a439c0e5641f26d0b40af41a7865951235ee

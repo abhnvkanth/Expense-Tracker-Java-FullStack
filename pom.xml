@@ -80,8 +80,14 @@
 			<artifactId>spring-boot-starter-security</artifactId>
 		</dependency>
 		<dependency>
+<<<<<<< HEAD
 			<groupId>com.mysql</groupId>
 			<artifactId>mysql-connector-j</artifactId>
+=======
+			<groupId>mysql</groupId>
+			<artifactId>mysql-connector-java</artifactId>
+			<version>8.0.33</version> <!-- ✅ Add this -->
+>>>>>>> 7ae1a439c0e5641f26d0b40af41a7865951235ee
 			<scope>runtime</scope>
 		</dependency>
 		<dependency>
@@ -104,6 +110,10 @@
 			<plugin>
 				<groupId>org.springframework.boot</groupId>
 				<artifactId>spring-boot-maven-plugin</artifactId>
+<<<<<<< HEAD
+=======
+				<version>3.2.4</version> <!-- Use a compatible version with your Spring Boot parent -->
+>>>>>>> 7ae1a439c0e5641f26d0b40af41a7865951235ee
 			</plugin>
 
 			<!-- Maven Compiler Plugin -->
@@ -123,4 +133,8 @@
 	</build>
 
 
+<<<<<<< HEAD
 </project>
+=======
+</project>
+>>>>>>> 7ae1a439c0e5641f26d0b40af41a7865951235ee
